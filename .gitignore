@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Compiled TVM shared libraries & C extensions
+*.so
+*.o
+*.dylib
+*.dll
+
+# TVM tuning logs and temporary directories
+tune_tmp/
+*.json.log
+*.log
+
+# Virtual environments
+tvm_venv/
+tvm_venv_new/
+.venv/
+venv/
+ENV/
+env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# IDE / Editor configs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db

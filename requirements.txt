@@ -1,0 +1,9 @@
+# Core runtime & verification dependencies
+numpy>=1.26.0
+
+# Optional (used for frontend experiments / profiling)
+psutil>=5.9.0
+decorator>=5.1.0
+
+# Note: Apache TVM 0.24.dev0 (Unity) must be built from source with LLVM enabled
+# and added to PYTHONPATH or installed in editable mode inside the active venv.
